@@ -2,7 +2,7 @@
 
 Ontwerp en maak voor een opdrachtgever een website op basis van een bestaande huisstijl.
 
-De instructie vind je in: [WIKI](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki)
+<!-- De instructie vind je in: [WIKI](https://github.com/fdnd-task/look-and-feel-corporate-identity/wiki) -->
 
 <img width="43%" height="2293" alt="image" src="https://github.com/user-attachments/assets/d0ea1cd2-3db1-4978-94e8-6778ff1e4a48" />
 <img width="56%" height="2539" alt="image" src="https://github.com/user-attachments/assets/e7936be0-2ed8-43e2-bd61-f9793beec180" />
@@ -14,6 +14,7 @@ Huidige versie: https://github.com/Lyndsey07/look-and-feel-corporate-identity
 
 ## Inhoudsopgave
 * [Beschrijving](#beschrijving)
+* [Gebruikers](#gebruikers)
 * [Kenmerken](#kenmerken)
 * [Bronnen](#bronnen)
 * [Licentie](#licentie)
@@ -24,9 +25,11 @@ Huidige versie: https://github.com/Lyndsey07/look-and-feel-corporate-identity
 <!-- Voeg een link toe naar Github Pages 🌐-->
 Voor Visual Thinking heb ik een website gemaakt met behulp van de gedeelde [stylesheet](https://github.com/STLdevelopment/look-and-feel-styleguide), die ik samen gemaakt heb met [Sun](https://github.com/STLdevelopment) en [Lou](https://github.com/louavb).
 
-Wij hebben de huiskleuren, typografie en formulieren in deze gedeelde stylesheet gezet. Dit functioneert als centraal punt voor alle opmaak over de hele website, dit zorgt ervoor dat de opmaak consistent is in de hele website. We hadden een Figma bestand gekregen met het design voor de nieuwe website, hieruit hebben we alle info gehaald voor de stylesheet.
+In deze repo is de website te vinden van de tekenmethodes overzichtspagina, met daarin een link naar de roadmap tekenmethodes detailpagina. Deze is nog niet compleet af, maar de huisstijl is al wel toegepast.
 
-## Gebruik
+<!-- Wij hebben de huiskleuren, typografie en formulieren in deze gedeelde stylesheet gezet. Dit functioneert als centraal punt voor alle opmaak over de hele website, dit zorgt ervoor dat de opmaak consistent is in de hele website. We hadden een Figma bestand gekregen met het design voor de nieuwe website, hieruit hebben we alle info gehaald voor de stylesheet. -->
+
+## Gebruikers
 De website is bedoeld voor iedereen, of je nu een student bent, een docent, of gewoon iemand die geïnteresseerd is in visuele tekenmethodes.
 
 ## Kenmerken
@@ -35,6 +38,7 @@ Deze website is gebouwd met HTML en CSS. De website bestaat op dit moment uit tw
 
 ## Bronnen
 - [Search bar](https://youtu.be/f6ocDCkCmhM)
+- [Figma design](https://www.figma.com/design/L6Xz5TeiDxiyCdtvC94zdO/Prototype-Visual-Thinking?node-id=272-1359&p=f&t=W7Cdq6hFNUrsuMlu-0)
 
 ## Definition of done
 Deze opdracht is done als:
